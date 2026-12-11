@@ -1,0 +1,200 @@
+{
+ "results": [
+  {
+   "test": "desktop nav → System Overview",
+   "ok": true,
+   "detail": "url=/system-overview h1='System Overview'"
+  },
+  {
+   "test": "desktop nav → Dashboard",
+   "ok": true,
+   "detail": "url=/dashboard h1='Live Dashboard'"
+  },
+  {
+   "test": "desktop nav → Components",
+   "ok": true,
+   "detail": "url=/components h1='Components'"
+  },
+  {
+   "test": "desktop nav → About",
+   "ok": true,
+   "detail": "url=/about h1='About the Project'"
+  },
+  {
+   "test": "desktop nav → Home",
+   "ok": true,
+   "detail": "url=/ h1='Automatic irrigation diverter gate with '"
+  },
+  {
+   "test": "landing 'Explore System' → /system-overview",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "landing 'Open Dashboard' → /dashboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "chart renders on first open (no empty chart)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "chart has seeded history points",
+   "ok": true,
+   "detail": "path segments≈39"
+  },
+  {
+   "test": "DEMO MODE visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "H1 value updates over time (live simulation)",
+   "ok": true,
+   "detail": "88.5cm → 85.3cm"
+  },
+  {
+   "test": "Activity log has entries",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "pause button toggles label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "resume button toggles back",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "invalid threshold (HMin ≥ HMax) rejected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "invalid threshold does not change decision text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "threshold change H1 Min=999 → K3 active",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "command shows B under K3",
+   "ok": true,
+   "detail": "Command B · actuator idle (simulated)"
+  },
+  {
+   "test": "threshold H2 band 100–200 → K1 active",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "command switches to A under K1",
+   "ok": true,
+   "detail": "Command A · actuator idle (simulated)"
+  },
+  {
+   "test": "actual position reaches A after confirmation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "log shows limit switch confirmation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "threshold HMax=0.5 → K2 active",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "K5 alert shown on invalid sensor",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "K5 rule badge active",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "K5 alert states actuator stopped only in simulation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "clear fault removes alert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "unconfirmed position → fault alert",
+   "ok": true,
+   "detail": "K5 fault: Limit switch not confirmed within timeout. Actuator stopped, fault logged. Actua"
+  },
+  {
+   "test": "clear fault after stuck actuator clears alert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "DEMO MODE still visible at end of run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "System Overview: labels present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "Components: all 6 groups present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "About: identity names present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "mobile: desktop nav hidden, hamburger visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "mobile: menu → Components works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "mobile: dashboard chart renders",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "mobile dashboard: no horizontal page overflow",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "test": "mobile system overview: no horizontal page overflow",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "test": "tablet dashboard: no horizontal overflow",
+   "ok": true,
+   "detail": "overflow=0px"
+  }
+ ],
+ "console": []
+}

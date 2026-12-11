@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #060f24;
+  background-image: radial-gradient(1200px 600px at 80% -10%, #132c55 0%, #060f24 55%);
+  color: #e2e8f0;
+}
+
+:root {
+  --font-sans: 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+}
